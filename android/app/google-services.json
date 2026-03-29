@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1022783692572",
+    "firebase_url": "https://quickfood-46789-default-rtdb.firebaseio.com",
+    "project_id": "quickfood-46789",
+    "storage_bucket": "quickfood-46789.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1022783692572:android:38719ea949b83fabc764d9",
+        "android_client_info": {
+          "package_name": "com.example.quickfood"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1022783692572-39on70uamrfvouba36fker7g7sff47cc.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.quickfood",
+            "certificate_hash": "027748996d0943c434b956b04b31f8c7cf7c8086"
+          }
+        },
+        {
+          "client_id": "1022783692572-ltbmnrb0jtd8564bl9qkcpcdjkiehm24.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBms3Lbi4ryxB0RHNaOoID4tCCD3Aw317E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1022783692572-ltbmnrb0jtd8564bl9qkcpcdjkiehm24.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
